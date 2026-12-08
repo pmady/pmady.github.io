@@ -1839,3 +1839,16 @@ img {
     align-items: center;
   }
 }
+
+.contrib-list code {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.78rem;
+}
+
+.contrib-ship {
+  display: inline-block;
+  margin-left: 4px;
+  font-size: 0.72rem;
+  color: var(--text-muted);
+  white-space: nowrap;
+}
